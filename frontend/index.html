@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Campus Lost & Found</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-cover bg-center bg-no-repeat flex justify-center"
+style="background-image: url('https://images.shiksha.com/mediadata/images/articles/1744019588phpVCRWzS.jpeg');"></body>>
+<div class="w-full max-w-5xl px-4 sm:px-6 lg:px-8 py-6">
+
+
+  <h1 class="text-4xl font-extrabold text-center mb-10 text-white drop-shadow-lg">
+    🎒 Campus Lost & Found
+  </h1>
+
+  <!-- Add Item Form -->
+  <!-- Add Item Form -->
+<div class="bg-white rounded-2xl shadow-xl mb-10 w-full max-w-xl mx-auto border border-gray-100">
+
+  <h2 class="text-2xl font-semibold mb-6 text-center">
+    Report Lost / Found Item
+  </h2>
+
+  <div class="space-y-4">
+    <div>
+      <label class="block text-sm font-medium mb-1">Title</label>
+      <input
+        id="title"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Eg: Black Wallet"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium mb-1">Description</label>
+      <input
+        id="description"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Eg: Found near library"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium mb-1">Category</label>
+      <input
+        id="category"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Eg: Wallet, ID Card"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium mb-1">Location</label>
+      <input
+        id="location"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Eg: Library"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium mb-1">Contact Info</label>
+      <input
+        id="contactInfo"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Phone number"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm font-medium mb-1">Status</label>
+      <select
+        id="status"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+      </select>
+    </div>
+
+    <button
+      onclick="addItem()"
+      class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition"
+    >
+      Submit
+    </button>
+  </div>
+</div>
+
+<!-- Filter Buttons -->
+<div class="flex justify-center mb-8">
+  <div class="inline-flex flex-wrap bg-white rounded-xl shadow-md overflow-hidden">
+    <button
+      onclick="loadItems()"
+      class="px-6 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 transition">
+      All
+    </button>
+
+    <button
+      onclick="loadItems('lost')"
+      class="px-6 py-2 text-sm font-semibold text-red-600 hover:bg-red-50 transition">
+      Lost
+    </button>
+
+    <button
+      onclick="loadItems('found')"
+      class="px-6 py-2 text-sm font-semibold text-green-600 hover:bg-green-50 transition">
+      Found
+    </button>
+  </div>
+</div>
+  <!-- Items List -->
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-xl font-semibold mb-4">Items</h2>
+    <div id="items" class="grid gap-4 grid-cols-1 sm:grid-cols-2"></div>
+  </div>
+
+  <script src="app.js"></script>
+</div>
+</body>
+</html>
